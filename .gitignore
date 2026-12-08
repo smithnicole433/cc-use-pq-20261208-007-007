@@ -1,0 +1,4 @@
+*.sqlite*
+*.db
+keys/
+node_modules/
